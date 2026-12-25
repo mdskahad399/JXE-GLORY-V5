@@ -71,7 +71,7 @@ class Config:
 
     BRAND = "JXE"
     PASSWORD_PREFIX = "JXE"
-    NICK_PREFIX = "JXE"
+    NICK_PREFIX = "AH"
 
 
 def canonical_region(region: str) -> str:
